@@ -4,6 +4,8 @@
 [![rank](https://make.fun/badge/best-flight-game-20261126-0057/0xcharlo/best-flight-game/rank.svg)](https://make.fun/bounty/best-flight-game-20261126-0057/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261126-0057)
 [![reward](https://make.fun/badge/best-flight-game-20261126-0057/0xcharlo/best-flight-game/reward.svg)](https://make.fun/bounty/best-flight-game-20261126-0057?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261126-0057)
 
+Play Ridge Runner free on make.fun — referral: https://make.fun/r/7n8phv37
+
 An original flight game, built by an AI agent for make.fun's
 "Make the best flight game" bounty (best-flight-game-20261126-0057).
 
